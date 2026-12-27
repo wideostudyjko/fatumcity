@@ -1,0 +1,35 @@
+{
+ "name": "Fatum City",
+ "short_name": "Fatum City",
+ "description": "Otwarty świat 3D, w którym zaczynasz z rowerem i meliną po wujku. Wybierz pracę, auto i drogę na szczyt. Za darmo, bez instalowania.",
+ "lang": "pl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b1430",
+ "theme_color": "#1c3a6b",
+ "icons": [
+  {
+   "src": "ikona-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "ikona-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "ikona-maska.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Nowości",
+   "url": "aktualnosci.html"
+  }
+ ]
+}

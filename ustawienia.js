@@ -1,0 +1,13 @@
+/* ================= TU WPISUJESZ SWOJE DANE =================
+   Wpisuj między cudzysłowy. Puste pole = strona tego nie pokaże.
+   Po zmianie zapisz plik na GitHubie (Commit changes). */
+window.USTAWIENIA = {
+  gra:      "https://wideostudyjko.github.io/tik-city/",
+  tiktok:   "",   // np. "https://www.tiktok.com/@twojanazwa"
+  discord:  "",   // zaproszenie, np. "https://discord.gg/..."
+  youtube:  "",   // adres kanału
+  email:    "",   // np. "kontakt@fatumcity.pl" (będzie widoczny dla wszystkich)
+  wsparcie: "",   // np. adres na Patronite albo Buy Me a Coffee
+  film:     "",   // ID filmu z YouTube, np. "dQw4w9WgXcQ"
+  wlasciciel: ""  // imię i nazwisko albo firma, do polityki prywatności
+};
